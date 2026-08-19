@@ -83,28 +83,6 @@ npm run build
 
 ---
 
-## ☁️ Deployment Guides
-
-### Option 1: Deploy to Vercel (Recommended — 1 Minute)
-1. Install the Vercel CLI (or connect your GitHub repository to [Vercel](https://vercel.com)):
-   ```bash
-   npx vercel
-   ```
-2. Follow the prompt (accept defaults). Vercel will automatically read `vercel.json` and deploy.
-
-### Option 2: Deploy to Netlify
-1. Run:
-   ```bash
-   npx netlify deploy --prod
-   ```
-2. Netlify will read `netlify.toml` and host the `dist/` directory with full client-side routing.
-
-### Option 3: GitHub Pages
-1. Push this repository to GitHub.
-2. In GitHub repository settings -> **Pages** -> Build from **GitHub Actions**.
-
----
-
 ## 📁 Repository File Structure
 
 ```
